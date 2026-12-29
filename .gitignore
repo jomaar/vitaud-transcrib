@@ -1,0 +1,15 @@
+# Python
+.venv/
+__pycache__/
+*.pyc
+
+# PyInstaller output (recreated by build_app.sh)
+build/
+dist/
+*.spec
+*.app/
+
+# Local files
+.DS_Store
+.env
+.claude/settings.local.json
