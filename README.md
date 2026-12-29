@@ -125,3 +125,7 @@ More of my tools:
 ## Built with
 
 [whisper.cpp](https://github.com/ggml-org/whisper.cpp) · [FFmpeg](https://ffmpeg.org) · [yt-dlp](https://github.com/yt-dlp/yt-dlp) · [LM Studio](https://lmstudio.ai) · [Claude](https://www.anthropic.com/claude) · Python and Tkinter
+
+## License
+
+Released under the [MIT License](LICENSE).
